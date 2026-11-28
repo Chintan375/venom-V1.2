@@ -4,13 +4,13 @@ import logging
 from aiogram import Bot
 import asyncio
 
-API_TOKEN = '7457443848:AAGuqW5Mq53PzTCzRi-ftOkjGsWH3SyzPt8'
-ADMIN_ID = '6967193423'
+API_TOKEN = '9261987927:AAFHX7qWcX7dzRhKAPD_0bGCKnC9PBFOOjE'
+ADMIN_ID = '8891205384'
 MAX_RESTARTS = 5
 RESTART_PERIOD = 60  # Seconds
 
 logging.basicConfig(level=logging.INFO, format='%(asctime)s - %(levelname)s - %(message)s')
-bot = Bot(7457443848:AAGuqW5Mq53PzTCzRi-ftOkjGsWH3SyzPt8)
+bot = Bot(9261987927:AAFHX7qWcX7dzRhKAPD_0bGCKnC9PBFOOjE)
 
 def start_bot():
     """Start the bot script as a subprocess."""
