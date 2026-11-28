@@ -8,10 +8,10 @@ import os
 from keep_alive import keep_alive
 keep_alive()
 # insert your Telegram bot token here
-bot = telebot.TeleBot('7457443848:AAGuqW5Mq53PzTCzRi-ftOkjGsWH3SyzPt8')
+bot = telebot.TeleBot('9261987927:AAFHX7qWcX7dzRhKAPD_0bGCKnC9PBFOOjE')
 
 # Admin user IDs
-admin_id = ["6967193423"]
+admin_id = ["8891205384"]
 
 # File to store allowed user IDs
 USER_FILE = "users.txt"
@@ -48,7 +48,7 @@ allowed_user_ids = read_users()
 
 # Function to log command to the file
 def log_command(user_id, target, port, time):
-    admin_id = ["5588464519"]
+    admin_id = ["8891205384"]
     user_info = bot.get_chat(user_id)
     if user_info.username:
         username = "@" + user_info.username
